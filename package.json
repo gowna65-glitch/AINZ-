@@ -1,0 +1,13 @@
+{
+  "name": "whatsapp-bot-gowna",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp Gowna65",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.7",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
